@@ -4,7 +4,7 @@ from setuptools import setup
 
 required_packages = [
     "numpy",
-    "pygame",
+    "pygame-ce",
     "tqdm",
 ]
 
